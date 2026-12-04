@@ -5,6 +5,16 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>03.12 – EU finanziert Meinungslenkung | Von Norbert Häring</title>
+<link>https://apolut.net/content/media/2026/12/standpunkte-20261203-apolut.mp3</link>
+<enclosure url="03.12_EU_finanziert_Meinungslenkung__Von_Norbert_Häring.mp3" type="audio/mpeg"/>
+</item>
+<item>
+<title>03.12 – EU verbietet KI-Nacktbilder | Von Janine Beicht</title>
+<link>https://apolut.net/content/media/2026/12/tagesdosis-20261203-apolut_KORR.mp3</link>
+<enclosure url="03.12_EU_verbietet_KI-Nacktbilder__Von_Janine_Beicht.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>02.12 – Unter Ausschluss der Öffentlichkeit: Milliarden für Kiew | Von Tilo Gräser</title>
 <link>https://apolut.net/content/media/2026/12/tagesdosis-20261202-apolut.mp3</link>
 <enclosure url="02.12_Unter_Ausschluss_der_Öffentlichkeit_Milliarden_für_Kiew__Von_Tilo_Gräser.mp3" type="audio/mpeg"/>
@@ -55,11 +65,6 @@
 <enclosure url="23.11_Geschichte_wiederholt_sich__Von_Thomas_Röper.mp3" type="audio/mpeg"/>
 </item>
 <item>
-<title>23.11 – Wenn Kriege das Klima zerstören | Von Paul Clemente</title>
-<link>https://apolut.net/content/media/2026/11/apolut_20261123_TD_Montag.mp3</link>
-<enclosure url="23.11_Wenn_Kriege_das_Klima_zerstören__Von_Paul_Clemente.mp3" type="audio/mpeg"/>
-</item>
-<item>
 <title>Windkraftlobby und Behörden – wer kontrolliert eigentlich wen? | Apolut Am Set</title>
 <link>https://apolut.net/content/media/2026/11/am-set-windkraftlobby-behoerden-apolut.mp3</link>
 <enclosure url="Windkraftlobby_und_Behörden_–_wer_kontrolliert_eigentlich_wen__Apolut_Am_Set.mp3" type="audio/mpeg"/>
@@ -73,11 +78,6 @@
 <title>Für wen arbeitet unser BlackRocker? | Uncut #93: Heute mit Kayvan Soufi-Siavash</title>
 <link>https://apolut.net/content/media/2026/11/uncut-93-kayvan-soufi-siavash-apolut.mp3</link>
 <enclosure url="Für_wen_arbeitet_unser_BlackRocker__Uncut_#93_Heute_mit_Kayvan_Soufi-Siavash.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>Die verborgene Agenda des Jeffrey Epstein | Im Gespräch mit B-LASH und Frank Höfer</title>
-<link>https://apolut.net/content/media/2026/09/im-gespraech-b-lash-frank-hoefer-apolut.mp3</link>
-<enclosure url="Die_verborgene_Agenda_des_Jeffrey_Epstein__Im_Gespräch_mit_B-LASH_und_Frank_Höfer.mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
