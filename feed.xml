@@ -5,6 +5,16 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>07.12 – Die stille Entstehung des europäischen Fiskalstaats | Von Michael Hollister</title>
+<link>https://apolut.net/content/media/2026/12/apolut_20261207_SP_Montag.mp3</link>
+<enclosure url="07.12_Die_stille_Entstehung_des_europäischen_Fiskalstaats__Von_Michael_Hollister.mp3" type="audio/mpeg"/>
+</item>
+<item>
+<title>07.12 – Sachsen-Anhalt vor dem Machtbeben | Von Paul Clemente</title>
+<link>https://apolut.net/content/media/2026/12/apolut_20261207_TD_Montag.mp3</link>
+<enclosure url="07.12_Sachsen-Anhalt_vor_dem_Machtbeben__Von_Paul_Clemente.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>04.12 – So kaufte Washington die Medien | Von Rainer Rupp</title>
 <link>https://apolut.net/content/media/2026/12/apolut_20261204_TD_Freitag.mp3</link>
 <enclosure url="04.12_So_kaufte_Washington_die_Medien__Von_Rainer_Rupp.mp3" type="audio/mpeg"/>
@@ -50,11 +60,6 @@
 <enclosure url="26.11_Wer_will_den_Krieg__Von_Jochen_Mitschka.mp3" type="audio/mpeg"/>
 </item>
 <item>
-<title>26.11 – Merz macht Deutschland arm! | Von Janine Beicht</title>
-<link>https://apolut.net/content/media/2026/11/tagesdosis-20261126-apolut-1.mp3</link>
-<enclosure url="26.11_Merz_macht_Deutschland_arm!__Von_Janine_Beicht.mp3" type="audio/mpeg"/>
-</item>
-<item>
 <title>Im Knast treffen sich die politischen Gefangenen | Im Gespräch mit Paul Brandenburg</title>
 <link>https://apolut.net/content/media/2026/12/im-gespraech-paul-brandenburg-4-apolut.mp3</link>
 <enclosure url="Im_Knast_treffen_sich_die_politischen_Gefangenen__Im_Gespräch_mit_Paul_Brandenburg.mp3" type="audio/mpeg"/>
@@ -73,11 +78,6 @@
 <title>„Warum ich – Wolf D. Kroll“ Antikriegsfilm | Im Gespräch mit Mario Nieswandt und Melanie Madaus</title>
 <link>https://apolut.net/content/media/2026/11/im-gespraech-nieswandt-madaus-apolut-2.mp3</link>
 <enclosure url="„Warum_ich_–_Wolf_D._Kroll“_Antikriegsfilm__Im_Gespräch_mit_Mario_Nieswandt_und_Melanie_Madaus.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>Für wen arbeitet unser BlackRocker? | Uncut #93: Heute mit Kayvan Soufi-Siavash</title>
-<link>https://apolut.net/content/media/2026/11/uncut-93-kayvan-soufi-siavash-apolut.mp3</link>
-<enclosure url="Für_wen_arbeitet_unser_BlackRocker__Uncut_#93_Heute_mit_Kayvan_Soufi-Siavash.mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
