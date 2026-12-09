@@ -5,6 +5,11 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>09.12 – Das Zeichen von Magdeburg | Von Tilo Gräser</title>
+<link>https://apolut.net/content/media/2026/12/tagesdosis-20261209-apolut.mp3</link>
+<enclosure url="09.12_Das_Zeichen_von_Magdeburg__Von_Tilo_Gräser.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>08.12 – Das Ende des digitalen Briefgeheimnisses? | Von Claudia Töpper</title>
 <link>https://apolut.net/content/media/2026/12/tagesdosis-20261208-apolut.mp3</link>
 <enclosure url="08.12_Das_Ende_des_digitalen_Briefgeheimnisses__Von_Claudia_Töpper.mp3" type="audio/mpeg"/>
@@ -55,9 +60,9 @@
 <enclosure url="30.11_Ulf_Poschardt_demaskiert_Florian_Schroeder__Von_Paul_Clemente.mp3" type="audio/mpeg"/>
 </item>
 <item>
-<title>27.11 – NATO zündelt im Mittelmeer | Von Rainer Rupp</title>
-<link>https://apolut.net/content/media/2026/11/tagesdosis-20261127-apolut.mp3</link>
-<enclosure url="27.11_NATO_zündelt_im_Mittelmeer__Von_Rainer_Rupp.mp3" type="audio/mpeg"/>
+<title>Wer AfD gewählt hat, muss jetzt wachsam bleiben! | Der Kommentar von Kayvan Soufi-Siavash (#16)</title>
+<link>https://apolut.net/content/media/2026/12/der-kommentar-16-wer-afd-gewaehlt-hat-apolut.mp3</link>
+<enclosure url="Wer_AfD_gewählt_hat,_muss_jetzt_wachsam_bleiben!__Der_Kommentar_von_Kayvan_Soufi-Siavash_(#16).mp3" type="audio/mpeg"/>
 </item>
 <item>
 <title>Im Knast treffen sich die politischen Gefangenen | Im Gespräch mit Paul Brandenburg</title>
@@ -73,11 +78,6 @@
 <title>Windkraftlobby und Behörden – wer kontrolliert eigentlich wen? | Apolut Am Set</title>
 <link>https://apolut.net/content/media/2026/11/am-set-windkraftlobby-behoerden-apolut.mp3</link>
 <enclosure url="Windkraftlobby_und_Behörden_–_wer_kontrolliert_eigentlich_wen__Apolut_Am_Set.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>„Warum ich – Wolf D. Kroll“ Antikriegsfilm | Im Gespräch mit Mario Nieswandt und Melanie Madaus</title>
-<link>https://apolut.net/content/media/2026/11/im-gespraech-nieswandt-madaus-apolut-2.mp3</link>
-<enclosure url="„Warum_ich_–_Wolf_D._Kroll“_Antikriegsfilm__Im_Gespräch_mit_Mario_Nieswandt_und_Melanie_Madaus.mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
