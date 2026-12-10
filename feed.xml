@@ -5,6 +5,16 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>10.12 – Kriegsgefahr | Von Thomas Röper</title>
+<link>https://apolut.net/content/media/2026/12/standpunkte-20261210-apolut--2-.mp3</link>
+<enclosure url="10.12_Kriegsgefahr__Von_Thomas_Röper.mp3" type="audio/mpeg"/>
+</item>
+<item>
+<title>10.12 – Sachsen-Anhalt: AfD an der Macht. Berlin tobt! | Von Janine Beicht</title>
+<link>https://apolut.net/content/media/2026/12/tagesdosis-20261210-apolut.mp3</link>
+<enclosure url="10.12_Sachsen-Anhalt_AfD_an_der_Macht._Berlin_tobt!__Von_Janine_Beicht.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>09.12 – Das Zeichen von Magdeburg | Von Tilo Gräser</title>
 <link>https://apolut.net/content/media/2026/12/tagesdosis-20261209-apolut.mp3</link>
 <enclosure url="09.12_Das_Zeichen_von_Magdeburg__Von_Tilo_Gräser.mp3" type="audio/mpeg"/>
@@ -45,19 +55,14 @@
 <enclosure url="02.12_Unter_Ausschluss_der_Öffentlichkeit_Milliarden_für_Kiew__Von_Tilo_Gräser.mp3" type="audio/mpeg"/>
 </item>
 <item>
-<title>01.12 – Gesinnung vor Gesundheit | Von Claudia Töpper</title>
-<link>https://apolut.net/content/media/2026/12/tagesdosis-20261201-apolut.mp3</link>
-<enclosure url="01.12_Gesinnung_vor_Gesundheit__Von_Claudia_Töpper.mp3" type="audio/mpeg"/>
+<title>Die Bellizisten kriegen Panik | Uncut #94: Heute mit Jens Fischer Rodrian</title>
+<link>https://apolut.net/content/media/2026/12/uncut-94-jens-fischer-rodrian-apolut.mp3</link>
+<enclosure url="Die_Bellizisten_kriegen_Panik__Uncut_#94_Heute_mit_Jens_Fischer_Rodrian.mp3" type="audio/mpeg"/>
 </item>
 <item>
-<title>30.11 – Der gescheiterte EU-Gipfel als Symbol der Spaltung der EU | Von Thomas Röper</title>
-<link>https://apolut.net/content/media/2026/11/apolut_20261130_SP_Montag.mp3</link>
-<enclosure url="30.11_Der_gescheiterte_EU-Gipfel_als_Symbol_der_Spaltung_der_EU__Von_Thomas_Röper.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>30.11 – Ulf Poschardt demaskiert Florian Schroeder | Von Paul Clemente</title>
-<link>https://apolut.net/content/media/2026/11/apolut_20261130_TD_Montag.mp3</link>
-<enclosure url="30.11_Ulf_Poschardt_demaskiert_Florian_Schroeder__Von_Paul_Clemente.mp3" type="audio/mpeg"/>
+<title>Politische Klasse in Deutschland will Krieg | Im Gespräch mit Russlands Botschafter Sergej Netschajew</title>
+<link>https://apolut.net/content/media/2026/12/im-gespraech-sergej-netschajew-apolut.mp3</link>
+<enclosure url="Politische_Klasse_in_Deutschland_will_Krieg__Im_Gespräch_mit_Russlands_Botschafter_Sergej_Netschajew.mp3" type="audio/mpeg"/>
 </item>
 <item>
 <title>Wer AfD gewählt hat, muss jetzt wachsam bleiben! | Der Kommentar von Kayvan Soufi-Siavash (#16)</title>
@@ -73,11 +78,6 @@
 <title>Wenn das Gas ausgeht, geht auch der Strom aus | Im Gespräch mit Stefan Spiegelsperger</title>
 <link>https://apolut.net/content/media/2026/12/im-gespraech-stefan-spiegelsperger-2-apolut.mp3</link>
 <enclosure url="Wenn_das_Gas_ausgeht,_geht_auch_der_Strom_aus__Im_Gespräch_mit_Stefan_Spiegelsperger.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>Windkraftlobby und Behörden – wer kontrolliert eigentlich wen? | Apolut Am Set</title>
-<link>https://apolut.net/content/media/2026/11/am-set-windkraftlobby-behoerden-apolut.mp3</link>
-<enclosure url="Windkraftlobby_und_Behörden_–_wer_kontrolliert_eigentlich_wen__Apolut_Am_Set.mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
