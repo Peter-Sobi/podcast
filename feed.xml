@@ -5,6 +5,11 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>17.12 – Wer will Frieden? | Von Janine Beicht</title>
+<link>https://apolut.net/content/media/2026/12/tagesdosis-20261217-apolut.mp3</link>
+<enclosure url="17.12_Wer_will_Frieden__Von_Janine_Beicht.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>16.12 – Außer Spesen nichts gewesen? | Von Tilo Gräser</title>
 <link>https://apolut.net/content/media/2026/12/tagesdosis-20261216-apolut.mp3</link>
 <enclosure url="16.12_Außer_Spesen_nichts_gewesen__Von_Tilo_Gräser.mp3" type="audio/mpeg"/>
@@ -73,11 +78,6 @@
 <title>Wer AfD gewählt hat, muss jetzt wachsam bleiben! | Der Kommentar von Kayvan Soufi-Siavash (#16)</title>
 <link>https://apolut.net/content/media/2026/12/der-kommentar-16-wer-afd-gewaehlt-hat-apolut.mp3</link>
 <enclosure url="Wer_AfD_gewählt_hat,_muss_jetzt_wachsam_bleiben!__Der_Kommentar_von_Kayvan_Soufi-Siavash_(#16).mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>Im Knast treffen sich die politischen Gefangenen | Im Gespräch mit Paul Brandenburg</title>
-<link>https://apolut.net/content/media/2026/12/im-gespraech-paul-brandenburg-4-apolut.mp3</link>
-<enclosure url="Im_Knast_treffen_sich_die_politischen_Gefangenen__Im_Gespräch_mit_Paul_Brandenburg.mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
