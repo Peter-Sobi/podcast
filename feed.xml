@@ -5,6 +5,16 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>22.12 – Die AfD und China: Was steckt dahinter? | Von Claudia Töpper</title>
+<link>https://apolut.net/content/media/2026/12/tagesdosis-20261222-apolut.mp3</link>
+<enclosure url="22.12_Die_AfD_und_China_Was_steckt_dahinter__Von_Claudia_Töpper.mp3" type="audio/mpeg"/>
+</item>
+<item>
+<title>21.12 – Was weiß der Staat über Dich? | Von Michael Hollister</title>
+<link>https://apolut.net/content/media/2026/12/apolut_20261221_SP_Montag.mp3</link>
+<enclosure url="21.12_Was_weiß_der_Staat_über_Dich__Von_Michael_Hollister.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>21.12 – Game over für die NGOs! | Von Paul Clemente</title>
 <link>https://apolut.net/content/media/2026/12/apolut_20261221_TD_Montag.mp3</link>
 <enclosure url="21.12_Game_over_für_die_NGOs!__Von_Paul_Clemente.mp3" type="audio/mpeg"/>
@@ -60,11 +70,6 @@
 <enclosure url="10.12_Sachsen-Anhalt_AfD_an_der_Macht._Berlin_tobt!__Von_Janine_Beicht.mp3" type="audio/mpeg"/>
 </item>
 <item>
-<title>09.12 – Das Zeichen von Magdeburg | Von Tilo Gräser</title>
-<link>https://apolut.net/content/media/2026/12/tagesdosis-20261209-apolut.mp3</link>
-<enclosure url="09.12_Das_Zeichen_von_Magdeburg__Von_Tilo_Gräser.mp3" type="audio/mpeg"/>
-</item>
-<item>
 <title>Die Bellizisten kriegen Panik | Uncut #94: Heute mit Jens Fischer Rodrian</title>
 <link>https://apolut.net/content/media/2026/12/uncut-94-jens-fischer-rodrian-apolut.mp3</link>
 <enclosure url="Die_Bellizisten_kriegen_Panik__Uncut_#94_Heute_mit_Jens_Fischer_Rodrian.mp3" type="audio/mpeg"/>
@@ -73,11 +78,6 @@
 <title>Politische Klasse in Deutschland will Krieg | Im Gespräch mit Russlands Botschafter Sergej Netschajew</title>
 <link>https://apolut.net/content/media/2026/12/im-gespraech-sergej-netschajew-apolut.mp3</link>
 <enclosure url="Politische_Klasse_in_Deutschland_will_Krieg__Im_Gespräch_mit_Russlands_Botschafter_Sergej_Netschajew.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>Wer AfD gewählt hat, muss jetzt wachsam bleiben! | Der Kommentar von Kayvan Soufi-Siavash (#16)</title>
-<link>https://apolut.net/content/media/2026/12/der-kommentar-16-wer-afd-gewaehlt-hat-apolut.mp3</link>
-<enclosure url="Wer_AfD_gewählt_hat,_muss_jetzt_wachsam_bleiben!__Der_Kommentar_von_Kayvan_Soufi-Siavash_(#16).mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
