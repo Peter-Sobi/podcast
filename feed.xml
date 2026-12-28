@@ -5,6 +5,11 @@
 <link>https://apolut.net</link>
 <description>Automatisch generierter Feed (32kbps, alte Dateien werden gelöscht)</description>
 <item>
+<title>28.12 – Trump will Kuba | Von Paul Clemente</title>
+<link>https://apolut.net/content/media/2026/12/apolut_20261228_TD_Montag.mp3</link>
+<enclosure url="28.12_Trump_will_Kuba__Von_Paul_Clemente.mp3" type="audio/mpeg"/>
+</item>
+<item>
 <title>22.12 – Die AfD und China: Was steckt dahinter? | Von Claudia Töpper</title>
 <link>https://apolut.net/content/media/2026/12/tagesdosis-20261222-apolut.mp3</link>
 <enclosure url="22.12_Die_AfD_und_China_Was_steckt_dahinter__Von_Claudia_Töpper.mp3" type="audio/mpeg"/>
@@ -68,11 +73,6 @@
 <title>Ist ärztliche Behandlung die Todesursache Nummer 3 ? | Im Gespräch mit Dr. Gunter Frank</title>
 <link>https://apolut.net/content/media/2026/12/im-gespraech-gunter-frank-apolut.mp3</link>
 <enclosure url="Ist_ärztliche_Behandlung_die_Todesursache_Nummer_3___Im_Gespräch_mit_Dr._Gunter_Frank.mp3" type="audio/mpeg"/>
-</item>
-<item>
-<title>Die Bellizisten kriegen Panik | Uncut #94: Heute mit Jens Fischer Rodrian</title>
-<link>https://apolut.net/content/media/2026/12/uncut-94-jens-fischer-rodrian-apolut.mp3</link>
-<enclosure url="Die_Bellizisten_kriegen_Panik__Uncut_#94_Heute_mit_Jens_Fischer_Rodrian.mp3" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
